@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Product+Sans:wght@400&display=swap");
+
+.search-container {
+  width: 100%;
+  height: 100%;
+  background: #040404;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  visibility: hidden;
+  will-change: opacity;
+}
+
+.search-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2.9375rem;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  border: 0.0625rem solid #019999;
+  border-radius: 0.75rem;
+}
+
+.google-logo {
+  color: #ffffff;
+  font-family: "Product Sans", -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: normal;
+  margin: 0;
+  text-align: center;
+}
+
+.search-box-wrapper {
+  position: relative;
+  max-width: 25.0625rem;
+  height: 11rem;
+  width: 100%;
+}
+
+.search-box-container {
+  position: relative;
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 0.0625rem solid #797888;
+}
+
+.search-box {
+  width: 100%;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  background: #121418;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #8a899b;
+  font-family: "Satoshi", -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+  padding: 0.625rem 3.125rem 0.625rem 2.5rem;
+  box-sizing: border-box;
+  /* will-change: contents; */
+}
+
+.google-icon {
+  position: absolute;
+  left: 0.8125rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1rem;
+  height: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.search-input::placeholder {
+  color: #8a899b;
+  font-feature-settings: "ss03" on;
+}
+
+.search-icon {
+  position: absolute;
+  right: 0.625rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.25rem;
+  height: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.suggestions-dropdown {
+  --target-height: 8.375rem;
+  height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  opacity: 0;
+  transform-origin: top;
+  transition: height 0.2s ease, opacity 0.2s ease;
+  overflow: hidden;
+  will-change: opacity;
+  width: 100%;
+  background: #121418;
+  border-radius: 0 0 0.5rem 0.5rem;
+  z-index: 10;
+}
+
+.suggestions-divider {
+  border-top: 0.0625rem solid #4a4b53;
+  background: #4a4b53;
+  margin: 0 1rem;
+}
+
+.suggestion-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.1s ease;
+  margin: 0 1rem;
+}
+
+.suggestion-icon {
+  width: 1rem;
+  height: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.suggestion-text {
+  color: #8a899b;
+  font-family: "Satoshi", -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+  font-feature-settings: "ss03" on;
+}

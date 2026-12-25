@@ -1,0 +1,1 @@
+export { TabsAnimation } from "./TabsAnimation";

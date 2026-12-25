@@ -1,0 +1,85 @@
+.browser-tabs-container {
+  display: flex;
+  width: 100%;
+  padding: 0.5rem 1.5rem;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-neutral-950);
+  border-radius: var(--radius-8);
+  border: 0.0625rem solid #01b3b3;
+  opacity: 0;
+  position: absolute;
+  top: 10%;
+  left: 0;
+  z-index: 1;
+  visibility: hidden;
+  will-change: opacity;
+}
+
+.browser-tabs-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.browser-icons {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.browser-close-icon,
+.browser-minimize-icon,
+.browser-maximize-icon {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+}
+
+.browser-close-icon {
+  background-color: #fe5f58;
+}
+
+.browser-minimize-icon {
+  background-color: #3f4040;
+}
+
+.browser-maximize-icon {
+  background-color: #28c840;
+}
+
+.browser-tabs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.browser-tab-item {
+  display: flex;
+  padding: 0.25rem 0.5rem;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+}
+
+.browser-tab-item.active {
+  background-color: var(--color-neutral-700);
+}
+
+.browser-tabs-right {
+  display: flex;
+  width: 1.5rem;
+  height: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  border-radius: 50%;
+  font-family: var(--font-satoshi);
+  color: #f7f8fd;
+  background-color: var(--color-neutral-700);
+}
